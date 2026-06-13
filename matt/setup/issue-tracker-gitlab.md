@@ -1,6 +1,6 @@
 # Issue tracker: GitLab
 
-Issues and PRDs for this repo live as GitLab issues. Use the [`glab`](https://gitlab.com/gitlab-org/cli) CLI for all operations.
+Work items, issues, and PRDs for this repo live as GitLab issues. Use the [`glab`](https://gitlab.com/gitlab-org/cli) CLI for all operations.
 
 ## Conventions
 
@@ -14,10 +14,10 @@ Issues and PRDs for this repo live as GitLab issues. Use the [`glab`](https://gi
 
 Infer the repo from `git remote -v` — `glab` does this automatically when run inside a clone.
 
-## When a skill says "publish to the issue tracker"
+## When a matt skill or user asks to publish a work item
 
 Create a GitLab issue.
 
-## When a skill says "fetch the relevant ticket"
+## When a matt skill or user asks to fetch the relevant ticket
 
 Run `glab issue view <number> --comments`.

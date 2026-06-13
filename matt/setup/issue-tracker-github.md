@@ -1,6 +1,6 @@
 # Issue tracker: GitHub
 
-Issues and PRDs for this repo live as GitHub issues. Use the `gh` CLI for all operations.
+Work items, issues, and PRDs for this repo live as GitHub issues. Use the `gh` CLI for all operations.
 
 ## Conventions
 
@@ -13,10 +13,10 @@ Issues and PRDs for this repo live as GitHub issues. Use the `gh` CLI for all op
 
 Infer the repo from `git remote -v` — `gh` does this automatically when run inside a clone.
 
-## When a skill says "publish to the issue tracker"
+## When a matt skill or user asks to publish a work item
 
 Create a GitHub issue.
 
-## When a skill says "fetch the relevant ticket"
+## When a matt skill or user asks to fetch the relevant ticket
 
 Run `gh issue view <number> --comments`.
